@@ -49,7 +49,7 @@ function Register() {
     <div className="auth-container">
       <form className="auth-card" onSubmit={handleRegister}>
         <h1>Buat Akun</h1>
-        <p>Mulai kelola keuanganmu bersama FinTrack.</p>
+        <p>Mulai kelola keuanganmu bersama VELTRI.</p>
 
         {error && (
           <div className="error-message">

@@ -48,7 +48,7 @@ function Login() {
     <div className="auth-container">
       <form className="auth-card" onSubmit={handleLogin}>
         <h1>Selamat Datang!</h1>
-        <p>Masuk ke akun FinTrack kamu.</p>
+        <p>Masuk ke akun VELTRI kamu.</p>
 
         {error && <div className="error-message">{error}</div>}
 

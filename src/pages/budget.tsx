@@ -222,7 +222,7 @@ function BudgetPage() {
       <main className="dashboard-main budget-page">
         <header className="budget-header">
           <div>
-            <span className="budget-eyebrow">FINTRACK / KEUANGAN</span>
+            <span className="budget-eyebrow">VELTRI / KEUANGAN</span>
             <h1>Anggaran</h1>
             <p>Atur dan pantau batas pengeluaran bulananmu.</p>
           </div>

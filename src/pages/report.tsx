@@ -157,7 +157,7 @@ function Report() {
     const doc = new jsPDF();
 
     doc.setFontSize(18);
-    doc.text("FINTRACK - LAPORAN KEUANGAN", 14, 20);
+    doc.text("VELTRI - LAPORAN KEUANGAN", 14, 20);
 
     doc.setFontSize(11);
     doc.text(`Periode: ${selectedMonth}`, 14, 30);
@@ -189,7 +189,7 @@ function Report() {
       },
     });
 
-    doc.save(`FinTrack-Laporan-${selectedMonth}.pdf`);
+    doc.save(`VELTRI-Laporan-${selectedMonth}.pdf`);
   };
 
   // EXPORT EXCEL
@@ -237,7 +237,7 @@ function Report() {
 
     XLSX.writeFile(
       workbook,
-      `FinTrack-Laporan-${selectedMonth}.xlsx`
+      `VELTRI-Laporan-${selectedMonth}.xlsx`
     );
   };
 
@@ -249,7 +249,7 @@ function Report() {
         <header className="report-header">
           <div>
             <span className="report-eyebrow">
-              FINTRACK / ANALISIS
+              VELTRI / ANALISIS
             </span>
             <h1>Laporan Keuangan</h1>
             <p>Pantau pemasukan dan pengeluaran keuanganmu.</p>

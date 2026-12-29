@@ -150,7 +150,7 @@ function CategoryPage() {
       <main className="dashboard-main category-page">
         <div className="category-header">
           <div>
-            <span className="category-eyebrow">FINTRACK / KEUANGAN</span>
+            <span className="category-eyebrow">VELTRI / KEUANGAN</span>
             <h1>Kategori</h1>
             <p>Kelola kategori pemasukan dan pengeluaranmu.</p>
           </div>
